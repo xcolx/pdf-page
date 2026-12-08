@@ -1,0 +1,9 @@
+{
+  "name": "pdf-page",
+  "private": true,
+  "description": "Libraries the page loads; copied into the image during the Docker build.",
+  "dependencies": {
+    "@cantoo/pdf-lib": "2.11.1",
+    "pdfjs-dist": "6.5.438"
+  }
+}
